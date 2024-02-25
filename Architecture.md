@@ -1,2 +1,2 @@
 Here is a brief architecture overview:
-![https://github.com/xsafter/Theona/blob/master/images/architecture.png](Components of the app)
+![Components of the app](https://github.com/xsafter/Theona/blob/master/images/architecture.png)
